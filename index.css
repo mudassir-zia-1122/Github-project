@@ -1,0 +1,57 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+}
+.start{
+    background-image: url(./perfume.jpeg);
+    background-size: cover;
+    height: 400px;
+}
+.header{
+    background-color: black;
+    color: white;
+    display: flex;
+    height: 70px;
+}
+ul{
+    display: flex;
+    
+
+}
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+li>a{
+    text-decoration: none;
+    padding: 20px;
+    font-size: 20px;
+    color: aliceblue;
+    display: flex;
+    margin-left: 30px;
+    justify-content: center;
+    justify-items: space-around;
+
+}
+.main{
+    text-align: center;
+}
+button{
+    padding: 10px;
+    font-size: 20px;
+    background-color: rgb(186, 113, 86);
+    color: white;
+    border: none;
+    border-radius: 10px;
+}
+.last{
+    text-align: center;
+    justify-content: center;
+}
+li>a:hover{
+    color: pink;
+}
